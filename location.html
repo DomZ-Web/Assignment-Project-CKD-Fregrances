@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>About — CKD Fragrances</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="location.css">
+
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@4.8.0/fonts/remixicon.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://unpkg.com/boxicons@latest/css/boxicons.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<header>
+    <a href="index.html" class="logo"><img src="/images/Logo_CKD-removebg-preview.png" alt="CKD Fragrance"></a>
+
+    <ul class="navbar">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="location.html" class="active">About</a></li>
+        <li><a href="Product page.html">Products</a></li>
+        <li><a href="#contact">Contact</a></li>
+        <li><a href="/Login/Login.html">Login</a></li>
+    </ul>
+
+    <div class="icons">
+        <a href="#"><i class="ri-search-line"></i></a>
+        <a href="#"><i class="ri-user-line"></i></a>
+        <a href="cart.html"><i class="ri-shopping-cart-line"></i></a>
+    </div>
+    <div class="bx bx-menu" id="menu-icon"></div>
+</header>
+
+<main>
+    <section class="about-section">
+        <div class="about-content">
+            <h2>About Us</h2>
+            <p>CKD Fragrances Give you a affordable prices. Visit our store or contact us for more details.</p>
+            <p><strong>Location:</strong> 608 Main St, TK </p>
+            <p><strong>Phone:</strong> +012 345 678</p>
+            <p><a href="https://maps.app.goo.gl/SXtN9yDipFGGoVXd9" target="_blank" rel="noopener">Open in Google Maps</a></p>
+        </div>
+        <div class="map-container">
+            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d821.7084379850862!2d104.88947215569154!3d11.571483623732286!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3109519e617fd2ad%3A0xf2d7ba03bf4d9285!2sWestern%20University%20Main%20Campus!5e0!3m2!1sen!2skh!4v1768152660569!5m2!1sen!2skh" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </div>
+    </section>
+</main>
+
+<div id="cart-modal" style="display:none; position:fixed; top:0; left:0; width:100%; height:100%; background:rgba(0,0,0,0.5); z-index:1000;">
+    <div style="background:white; margin:10% auto; padding:20px; width:80%; max-width:600px;">
+        <h2>Shopping Cart</h2>
+        <div id="cart-items"></div>
+        <p id="total-price"></p>
+        <button onclick="document.getElementById('cart-modal').style.display='none'">Close</button>
+    </div>
+</div>
+
+<script src="cart.js"></script>
+<script src="page-transition.js"></script>
+
+<style>
+/* ensure main content clears fixed header */
+main{ padding-top:120px; }
+</style>
+</body>
+</html>

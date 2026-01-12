@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Products</title>
+    <link rel="stylesheet" href="./Product.CSS">
+
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@4.8.0/fonts/remixicon.css"
+    rel="stylesheet">
+
+    <link rel="stylesheet"
+  href="https://unpkg.com/boxicons@latest/css/boxicons.min.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <style>
+    /* Add border and styling to dynamically inserted add-to-cart buttons */
+    .product .add-to-cart {
+        border: 2px solid var(--text_color);
+        background: transparent;
+        color: var(--text_color);
+        padding: 10px 16px;
+        border-radius: 12px;
+        display: inline-block;
+        margin-top: 12px;
+        text-decoration: none;
+        transition: all .25s ease;
+    }
+    .product .add-to-cart:hover{
+        background: var(--text_color);
+        color: var(--bg_color);
+        transform: translateY(-3px);
+    }
+    </style>
+</head>
+<body>
+
+    <!---header section design--->
+    <header>    
+        <a href="index.html" class="logo"><img src="/images/Logo_CKD-removebg-preview.png" alt="CKD Fragrance"></a>
+        <ul class="navbar">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="index.html#about">About</a></li>
+            <li><a href="Product page.html" class="active">Products</a></li>
+            <li><a href="index.html#contact">Contact</a></li>
+            <li><a href="index.html#login">Login</a></li>     
+        </ul>
+
+        <div class="icons">
+            <a href="#"><i class="ri-search-line"></i></a>
+            <a href="#"><i class="ri-user-line"></i></a>
+            <a href="cart.html"><i class="ri-shopping-cart-line"></i></a>
+        </div>
+        <div class="bx bx-menu" id="menu-icon"></div>
+    </header>
+
+    <!---Product section design--->
+    <section class="product">
+        <div class="middle-text">
+            <h2>Our <span>Products</span></h2>
+        </div>
+
+        <div class="product-content">
+            <div class="box">
+                <div class="box-img">
+                    <img src="https://m.media-amazon.com/images/I/31uc9z0JWXL._SX342_SY445_QL70_FMwebp_.jpg" alt="">
+                    <img loading="lazy">
+                </div>
+                <h3>Azzaro The Most Wanted</h3>
+                <h4>Eau de Parfum</h4>
+                <div class="inbox">
+                    <div>
+                        <a href="#" class="price">$110.00</a>
+                    </div>
+                    <div class="rating">
+                        <a href="#"><i class="ri-star-fill"></i></a>
+                        <a href="#"><i class="ri-star-fill"></i></a>
+                        <a href="#"><i class="ri-star-fill"></i></a>
+                        <a href="#"><i class="ri-star-fill"></i></a>
+                        <a href="#"><i class="ri-star-fill"></i></a>
+                    </div>
+                </div>
+                <div class="heart">
+                    <i class="ri-heart-fill"></i>
+                </div>
+            </div>
+
+            <div class="box">
+                <div class="box-img">
+                    <img src="https://m.media-amazon.com/images/I/31SEj0PIQnL._SX342_SY445_QL70_FMwebp_.jpg" alt="">
+                    <img loading="lazy">
+                </div>
+                <h3>Creed Aventus</h3>
+                <h4>Eau de Parfum</h4>
+                <div class="inbox">
+                    <div>
+                        <a href="#" class="price">$330.00</a>
+                    </div>
+                    <div class="rating">
+                        <a href="#"><i class="ri-star-fill"></i></a>
+                        <a href="#"><i class="ri-star-fill"></i></a>
+                        <a href="#"><i class="ri-star-fill"></i></a>
+                        <a href="#"><i class="ri-star-fill"></i></a>
+                        <a href="#"><i class="ri-star-fill"></i></a>
+                    </div>
+                </div>
+                <div class="heart">
+                    <i class="ri-heart-fill"></i>
+                </div>
+            </div>
+
+            <div class="box">
+                <div class="box-img">
+                    <img src="https://m.media-amazon.com/images/I/51kBVcyvKgL._SY679_.jpg" alt="">
+                    <img loading="lazy">
+                </div>
+                <h3>Dior Sauvage Elixir</h3>
+                <h4>Eau de Parfum</h4>
+                <div class="inbox">
+                    <div>
+                        <a href="#" class="price">$145.00</a>
+                    </div>
+                    <div class="rating">
+                        <a href="#"><i class="ri-star-fill"></i></a>
+                        <a href="#"><i class="ri-star-fill"></i></a>
+                        <a href="#"><i class="ri-star-fill"></i></a>
+                        <a href="#"><i class="ri-star-fill"></i></a>
+                        <a href="#"><i class="ri-star-fill"></i></a>
+                    </div>
+                </div>
+                <div class="heart">
+                    <i class="ri-heart-fill"></i>
+                </div>
+            </div>
+
+            <div class="box">
+                <div class="box-img">
+                    <img src="https://m.media-amazon.com/images/I/51WcWxFtsdL._SX522_.jpg" alt="">
+                    <img loading="lazy">
+                </div>
+                <h3>Giorgio Armani Acqua Di Gio</h3>
+                <h4>Parfum</h4>
+                <div class="inbox">
+                    <div>
+                        <a href="#" class="price">$120.00</a>
+                    </div>
+                    <div class="rating">
+                        <a href="#"><i class="ri-star-fill"></i></a>
+                        <a href="#"><i class="ri-star-fill"></i></a>
+                        <a href="#"><i class="ri-star-fill"></i></a>
+                        <a href="#"><i class="ri-star-fill"></i></a>
+                        <a href="#"><i class="ri-star-fill"></i></a>
+                    </div>
+                </div>
+                <div class="heart">
+                    <i class="ri-heart-fill"></i>
+                </div>
+            </div>
+
+            <div class="box">
+                <div class="box-img">
+                    <img src="https://www.sephora.com/productimages/sku/s1284710-main-zoom.jpg?imwidth=612" alt="">
+                    <img loading="lazy">
+                </div>
+                <h3>Chanel Bleu de Chanel</h3>
+                <h4>Eau de Toilette</h4>
+                <div class="inbox">
+                    <div>
+                        <a href="#" class="price">$135.00</a>
+                    </div>
+                    <div class="rating">
+                        <a href="#"><i class="ri-star-fill"></i></a>
+                        <a href="#"><i class="ri-star-fill"></i></a>
+                        <a href="#"><i class="ri-star-fill"></i></a>
+                        <a href="#"><i class="ri-star-fill"></i></a>
+                        <a href="#"><i class="ri-star-fill"></i></a>
+                    </div>
+                </div>
+                <div class="heart">
+                    <i class="ri-heart-fill"></i>
+                </div>
+            </div>
+
+            <div class="box">
+                <div class="box-img">
+                    <img src="https://m.media-amazon.com/images/I/61QSbjK0NPL._SY679_.jpg" alt="">
+                    <img loading="lazy">
+                </div>
+                <h3>Paco Rabanne 1 Million</h3>
+                <h4>Eau de Toilette</h4>
+                <div class="inbox">
+                    <div>
+                        <a href="#" class="price">$205.00</a>
+                    </div>
+                    <div class="rating">
+                        <a href="#"><i class="ri-star-fill"></i></a>
+                        <a href="#"><i class="ri-star-fill"></i></a>
+                        <a href="#"><i class="ri-star-fill"></i></a>
+                        <a href="#"><i class="ri-star-fill"></i></a>
+                        <a href="#"><i class="ri-star-fill"></i></a>
+                    </div>
+                </div>
+                <div class="heart">
+                    <i class="ri-heart-fill"></i>
+                </div>
+            </div>
+
+            <div class="box">
+                <div class="box-img">
+                    <img src="https://m.media-amazon.com/images/I/71xtYVTpGbL._SL1500_.jpg" alt="">
+                    <img loading="lazy">
+                </div>
+                <h3>Maison Margiela Jazz Club</h3>
+                <h4>Eau de Toilette</h4>
+                <div class="inbox">
+                    <div>
+                        <a href="#" class="price">$150.00</a>
+                    </div>
+                    <div class="rating">
+                        <a href="#"><i class="ri-star-fill"></i></a>
+                        <a href="#"><i class="ri-star-fill"></i></a>
+                        <a href="#"><i class="ri-star-fill"></i></a>
+                        <a href="#"><i class="ri-star-fill"></i></a>
+                        <a href="#"><i class="ri-star-fill"></i></a>
+                    </div>
+                </div>
+                <div class="heart">
+                    <i class="ri-heart-fill"></i>
+                </div>
+            </div>
+
+            <div class="box">
+                <div class="box-img">
+                    <img src="https://shop.adr.it/media/amasty/amoptmobile/catalog/product/cache/4ccbb7ca5ee2132ba9ddc69d6c8fcd4c/L/T/LTR_101028290_1_jpeg.webp" alt="">
+                    <img loading="lazy">
+                </div>
+                <h3>Versace Eros</h3>
+                <h4>Eau de Toilette</h4>
+                <div class="inbox">
+                    <div>
+                        <a href="#" class="price">$85.00</a>
+                    </div>
+                    <div class="rating">
+                        <a href="#"><i class="ri-star-fill"></i></a>
+                        <a href="#"><i class="ri-star-fill"></i></a>
+                        <a href="#"><i class="ri-star-fill"></i></a>
+                        <a href="#"><i class="ri-star-fill"></i></a>
+                        <a href="#"><i class="ri-star-fill"></i></a>
+                    </div>
+                </div>
+                <div class="heart">
+                    <i class="ri-heart-fill"></i>
+                </div>
+            </div>
+
+            <div class="box">
+                <div class="box-img">
+                    <img src="https://fimgs.net/mdimg/perfume-thumbs/375x500.78739.jpg" alt="">
+                    <img loading="lazy">
+                </div>
+                <h3>Valentino Donna Born In Roma</h3>
+                <h4>Intense Eau de Parfum</h4>
+                <div class="inbox">
+                    <div>
+                        <a href="#" class="price">$145.00</a>
+                    </div>
+                    <div class="rating">
+                        <a href="#"><i class="ri-star-fill"></i></a>
+                        <a href="#"><i class="ri-star-fill"></i></a>
+                        <a href="#"><i class="ri-star-fill"></i></a>
+                        <a href="#"><i class="ri-star-fill"></i></a>
+                        <a href="#"><i class="ri-star-fill"></i></a>
+                    </div>
+                </div>
+                <div class="heart">
+                    <i class="ri-heart-fill"></i>
+                </div>
+            </div>
+
+            <div class="box">
+                <div class="box-img">
+                    <img src="https://media.theperfumeshop.com/medias/sys_master/prd-images/h24/hba/10258418270238/prd-front-1151513_420x420/yves-saint-laurent-black-opium-eau-de-parfum-spray-420x420.jpg" alt="">
+                    <img loading="lazy">
+                </div>
+                <h3>Black Opium Over Red</h3>
+                <h4>Yves Saint Laurent</h4>
+                <div class="inbox">
+                    <div>
+                        <a href="#" class="price">$90.00</a>
+                    </div>
+                    <div class="rating">
+                        <a href="#"><i class="ri-star-fill"></i></a>
+                        <a href="#"><i class="ri-star-fill"></i></a>
+                        <a href="#"><i class="ri-star-fill"></i></a>
+                        <a href="#"><i class="ri-star-fill"></i></a>
+                        <a href="#"><i class="ri-star-fill"></i></a>
+                    </div>
+                </div>
+                <div class="heart">
+                    <i class="ri-heart-fill"></i>
+                </div>
+            </div>
+
+            <div class="box">
+                <div class="box-img">
+                    <img src="https://fimgs.net/mdimg/perfume-thumbs/375x500.93887.jpg" alt="">
+                    <img loading="lazy">
+                </div>
+                <h3>Gaultier Divine</h3>
+                <h4>Jean Paul Gaultier</h4>
+                <div class="inbox">
+                    <div>
+                        <a href="#" class="price">$100.00</a>
+                    </div>
+                    <div class="rating">
+                        <a href="#"><i class="ri-star-fill"></i></a>
+                        <a href="#"><i class="ri-star-fill"></i></a>
+                        <a href="#"><i class="ri-star-fill"></i></a>
+                        <a href="#"><i class="ri-star-fill"></i></a>
+                        <a href="#"><i class="ri-star-fill"></i></a>
+                    </div>
+                </div>
+                <div class="heart">
+                    <i class="ri-heart-fill"></i>
+                </div>
+            </div>
+        </div>
+    </section>
+
+        <script src="cart.js"></script>
+        <script>
+        // Add "Add to cart" buttons to each product box and wire redirect
+        document.addEventListener('DOMContentLoaded', function(){
+            const boxes = document.querySelectorAll('.product .box');
+            boxes.forEach((box, idx) => {
+                const imgEl = box.querySelector('.box-img img');
+                const nameEl = box.querySelector('h3');
+                const priceEl = box.querySelector('.price');
+                const img = imgEl ? imgEl.src : '';
+                const name = nameEl ? nameEl.textContent.trim() : ('product-' + idx);
+                let price = 0;
+                if(priceEl){
+                    price = Number(priceEl.textContent.replace(/[^0-9\.]/g,'')) || 0;
+                }
+
+                const id = 'p' + (idx + 1);
+                const btn = document.createElement('a');
+                btn.href = '#';
+                btn.className = 'row-btn add-to-cart';
+                btn.dataset.id = id;
+                btn.dataset.name = name;
+                btn.dataset.price = price;
+                btn.dataset.img = img;
+                btn.dataset.redirect = 'true';
+                btn.textContent = 'Add to cart';
+
+                // append the button into the box (after rating)
+                const inbox = box.querySelector('.inbox');
+                if(inbox) inbox.insertAdjacentElement('afterend', btn);
+                else box.appendChild(btn);
+            });
+        });
+        </script>
+
+    </body>
+    </html>
